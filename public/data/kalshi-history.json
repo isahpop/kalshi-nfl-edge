@@ -1,164 +1,24 @@
 {
-  "generatedAt": "2026-11-29T21:47:46.340Z",
-  "firstCapture": "2026-11-15T22:53:44.815Z",
-  "lastCapture": "2026-11-29T21:47:46.340Z",
+  "generatedAt": "2026-11-30T03:29:08.366Z",
+  "firstCapture": "2026-11-16T06:39:12.689Z",
+  "lastCapture": "2026-11-30T03:29:08.366Z",
   "snapshots": 38,
-  "observations": 1942,
-  "trackedContracts": 96,
+  "observations": 1938,
+  "trackedContracts": 88,
   "windowDays": 14,
   "coverage": "Kalshi quotes captured every ~2 hours; selected NFL windows include timestamped sportsbook no-vig consensus from Vercel when fresh. Best asks are not fills.",
   "contracts": {
-    "KXNFLGAME-26NOV15LARARI-ARI": {
-      "observations": 1,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
-      "lastSeen": "2026-11-15T22:53:44.815Z",
-      "firstYesAsk": 0.02,
-      "latestYesAsk": 0.02,
-      "latestNoAsk": 0.99,
-      "yesAskChangeCents": 0,
-      "yesAskLow": 0.02,
-      "yesAskHigh": 0.02,
-      "recent": [
-        {
-          "at": "2026-11-15T22:53:44.815Z",
-          "yesAsk": 0.02
-        }
-      ]
-    },
-    "KXNFLGAME-26NOV15LARARI-LAR": {
-      "observations": 1,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
-      "lastSeen": "2026-11-15T22:53:44.815Z",
-      "firstYesAsk": 0.99,
-      "latestYesAsk": 0.99,
-      "latestNoAsk": 0.02,
-      "yesAskChangeCents": 0,
-      "yesAskLow": 0.99,
-      "yesAskHigh": 0.99,
-      "recent": [
-        {
-          "at": "2026-11-15T22:53:44.815Z",
-          "yesAsk": 0.99
-        }
-      ]
-    },
-    "KXNFLGAME-26NOV15PITCIN-CIN": {
-      "observations": 1,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
-      "lastSeen": "2026-11-15T22:53:44.815Z",
-      "firstYesAsk": 0.65,
-      "latestYesAsk": 0.65,
-      "latestNoAsk": 0.36,
-      "yesAskChangeCents": 0,
-      "yesAskLow": 0.65,
-      "yesAskHigh": 0.65,
-      "recent": [
-        {
-          "at": "2026-11-15T22:53:44.815Z",
-          "yesAsk": 0.65
-        }
-      ]
-    },
-    "KXNFLGAME-26NOV15PITCIN-PIT": {
-      "observations": 1,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
-      "lastSeen": "2026-11-15T22:53:44.815Z",
-      "firstYesAsk": 0.36,
-      "latestYesAsk": 0.36,
-      "latestNoAsk": 0.65,
-      "yesAskChangeCents": 0,
-      "yesAskLow": 0.36,
-      "yesAskHigh": 0.36,
-      "recent": [
-        {
-          "at": "2026-11-15T22:53:44.815Z",
-          "yesAsk": 0.36
-        }
-      ]
-    },
-    "KXNFLGAME-26NOV15SEALV-LV": {
-      "observations": 1,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
-      "lastSeen": "2026-11-15T22:53:44.815Z",
-      "firstYesAsk": 0.17,
-      "latestYesAsk": 0.17,
-      "latestNoAsk": 0.84,
-      "yesAskChangeCents": 0,
-      "yesAskLow": 0.17,
-      "yesAskHigh": 0.17,
-      "recent": [
-        {
-          "at": "2026-11-15T22:53:44.815Z",
-          "yesAsk": 0.17
-        }
-      ]
-    },
-    "KXNFLGAME-26NOV15SEALV-SEA": {
-      "observations": 1,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
-      "lastSeen": "2026-11-15T22:53:44.815Z",
-      "firstYesAsk": 0.84,
-      "latestYesAsk": 0.84,
-      "latestNoAsk": 0.17,
-      "yesAskChangeCents": 0,
-      "yesAskLow": 0.84,
-      "yesAskHigh": 0.84,
-      "recent": [
-        {
-          "at": "2026-11-15T22:53:44.815Z",
-          "yesAsk": 0.84
-        }
-      ]
-    },
-    "KXNFLGAME-26NOV15SFDAL-DAL": {
-      "observations": 1,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
-      "lastSeen": "2026-11-15T22:53:44.815Z",
-      "firstYesAsk": 0.33,
-      "latestYesAsk": 0.33,
-      "latestNoAsk": 0.68,
-      "yesAskChangeCents": 0,
-      "yesAskLow": 0.33,
-      "yesAskHigh": 0.33,
-      "recent": [
-        {
-          "at": "2026-11-15T22:53:44.815Z",
-          "yesAsk": 0.33
-        }
-      ]
-    },
-    "KXNFLGAME-26NOV15SFDAL-SF": {
-      "observations": 1,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
-      "lastSeen": "2026-11-15T22:53:44.815Z",
-      "firstYesAsk": 0.68,
-      "latestYesAsk": 0.68,
-      "latestNoAsk": 0.33,
-      "yesAskChangeCents": 0,
-      "yesAskLow": 0.68,
-      "yesAskHigh": 0.68,
-      "recent": [
-        {
-          "at": "2026-11-15T22:53:44.815Z",
-          "yesAsk": 0.68
-        }
-      ]
-    },
     "KXNFLGAME-26NOV16LACBAL-BAL": {
-      "observations": 4,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 3,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-17T02:57:41.440Z",
-      "firstYesAsk": 0.67,
+      "firstYesAsk": 0.69,
       "latestYesAsk": 0.34,
       "latestNoAsk": 0.67,
-      "yesAskChangeCents": -33,
+      "yesAskChangeCents": -35,
       "yesAskLow": 0.34,
       "yesAskHigh": 0.69,
       "recent": [
-        {
-          "at": "2026-11-15T22:53:44.815Z",
-          "yesAsk": 0.67
-        },
         {
           "at": "2026-11-16T06:39:12.689Z",
           "yesAsk": 0.69
@@ -174,20 +34,16 @@
       ]
     },
     "KXNFLGAME-26NOV16LACBAL-LAC": {
-      "observations": 4,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 3,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-17T02:57:41.440Z",
-      "firstYesAsk": 0.34,
+      "firstYesAsk": 0.32,
       "latestYesAsk": 0.67,
       "latestNoAsk": 0.34,
-      "yesAskChangeCents": 33,
+      "yesAskChangeCents": 35,
       "yesAskLow": 0.32,
       "yesAskHigh": 0.67,
       "recent": [
-        {
-          "at": "2026-11-15T22:53:44.815Z",
-          "yesAsk": 0.34
-        },
         {
           "at": "2026-11-16T06:39:12.689Z",
           "yesAsk": 0.32
@@ -203,20 +59,16 @@
       ]
     },
     "KXNFLGAME-26NOV19INDHOU-HOU": {
-      "observations": 12,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 11,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-20T03:25:04.388Z",
-      "firstYesAsk": 0.81,
+      "firstYesAsk": 0.83,
       "latestYesAsk": 1,
       "latestNoAsk": 0.01,
-      "yesAskChangeCents": 19,
-      "yesAskLow": 0.81,
+      "yesAskChangeCents": 17,
+      "yesAskLow": 0.83,
       "yesAskHigh": 1,
       "recent": [
-        {
-          "at": "2026-11-15T22:53:44.815Z",
-          "yesAsk": 0.81
-        },
         {
           "at": "2026-11-16T06:39:12.689Z",
           "yesAsk": 0.83
@@ -264,20 +116,16 @@
       ]
     },
     "KXNFLGAME-26NOV19INDHOU-IND": {
-      "observations": 12,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 11,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-20T03:25:04.388Z",
-      "firstYesAsk": 0.2,
+      "firstYesAsk": 0.19,
       "latestYesAsk": 0.01,
       "latestNoAsk": 1,
-      "yesAskChangeCents": -19,
+      "yesAskChangeCents": -18,
       "yesAskLow": 0.01,
-      "yesAskHigh": 0.2,
+      "yesAskHigh": 0.19,
       "recent": [
-        {
-          "at": "2026-11-15T22:53:44.815Z",
-          "yesAsk": 0.2
-        },
         {
           "at": "2026-11-16T06:39:12.689Z",
           "yesAsk": 0.19
@@ -325,15 +173,15 @@
       ]
     },
     "KXNFLGAME-26NOV22ARIKC-ARI": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
-      "firstYesAsk": 0.12,
+      "firstYesAsk": 0.09,
       "latestYesAsk": 0.01,
       "latestNoAsk": 1,
-      "yesAskChangeCents": -11,
+      "yesAskChangeCents": -8,
       "yesAskLow": 0.01,
-      "yesAskHigh": 0.12,
+      "yesAskHigh": 0.1,
       "recent": [
         {
           "at": "2026-11-19T00:27:13.696Z",
@@ -386,14 +234,14 @@
       ]
     },
     "KXNFLGAME-26NOV22ARIKC-KC": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
-      "firstYesAsk": 0.9,
+      "firstYesAsk": 0.92,
       "latestYesAsk": 1,
       "latestNoAsk": 0.01,
-      "yesAskChangeCents": 10,
-      "yesAskLow": 0.9,
+      "yesAskChangeCents": 8,
+      "yesAskLow": 0.91,
       "yesAskHigh": 1,
       "recent": [
         {
@@ -447,8 +295,8 @@
       ]
     },
     "KXNFLGAME-26NOV22BALCAR-BAL": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
       "firstYesAsk": 0.46,
       "latestYesAsk": 0.27,
@@ -508,8 +356,8 @@
       ]
     },
     "KXNFLGAME-26NOV22BALCAR-CAR": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
       "firstYesAsk": 0.56,
       "latestYesAsk": 0.74,
@@ -569,15 +417,15 @@
       ]
     },
     "KXNFLGAME-26NOV22JACNYG-JAC": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
-      "firstYesAsk": 0.76,
+      "firstYesAsk": 0.72,
       "latestYesAsk": 0.72,
       "latestNoAsk": 0.29,
-      "yesAskChangeCents": -4,
+      "yesAskChangeCents": 0,
       "yesAskLow": 0.71,
-      "yesAskHigh": 0.76,
+      "yesAskHigh": 0.72,
       "recent": [
         {
           "at": "2026-11-19T00:27:13.696Z",
@@ -630,14 +478,14 @@
       ]
     },
     "KXNFLGAME-26NOV22JACNYG-NYG": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
-      "firstYesAsk": 0.27,
+      "firstYesAsk": 0.3,
       "latestYesAsk": 0.29,
       "latestNoAsk": 0.72,
-      "yesAskChangeCents": 2,
-      "yesAskLow": 0.27,
+      "yesAskChangeCents": -1,
+      "yesAskLow": 0.29,
       "yesAskHigh": 0.3,
       "recent": [
         {
@@ -691,14 +539,14 @@
       ]
     },
     "KXNFLGAME-26NOV22LVDEN-DEN": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
-      "firstYesAsk": 0.79,
+      "firstYesAsk": 0.83,
       "latestYesAsk": 0.84,
       "latestNoAsk": 0.17,
-      "yesAskChangeCents": 5,
-      "yesAskLow": 0.79,
+      "yesAskChangeCents": 1,
+      "yesAskLow": 0.83,
       "yesAskHigh": 0.84,
       "recent": [
         {
@@ -752,15 +600,15 @@
       ]
     },
     "KXNFLGAME-26NOV22LVDEN-LV": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
-      "firstYesAsk": 0.23,
+      "firstYesAsk": 0.18,
       "latestYesAsk": 0.17,
       "latestNoAsk": 0.84,
-      "yesAskChangeCents": -6,
+      "yesAskChangeCents": -1,
       "yesAskLow": 0.17,
-      "yesAskHigh": 0.23,
+      "yesAskHigh": 0.18,
       "recent": [
         {
           "at": "2026-11-19T00:27:13.696Z",
@@ -813,8 +661,8 @@
       ]
     },
     "KXNFLGAME-26NOV22MIABUF-BUF": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
       "firstYesAsk": 0.92,
       "latestYesAsk": 1,
@@ -874,8 +722,8 @@
       ]
     },
     "KXNFLGAME-26NOV22MIABUF-MIA": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
       "firstYesAsk": 0.09,
       "latestYesAsk": 0.01,
@@ -935,15 +783,15 @@
       ]
     },
     "KXNFLGAME-26NOV22MINSF-MIN": {
-      "observations": 21,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 20,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-23T02:51:31.700Z",
-      "firstYesAsk": 0.44,
+      "firstYesAsk": 0.43,
       "latestYesAsk": 0.05,
       "latestNoAsk": 0.96,
-      "yesAskChangeCents": -39,
+      "yesAskChangeCents": -38,
       "yesAskLow": 0.05,
-      "yesAskHigh": 0.44,
+      "yesAskHigh": 0.43,
       "recent": [
         {
           "at": "2026-11-19T10:26:28.065Z",
@@ -996,13 +844,13 @@
       ]
     },
     "KXNFLGAME-26NOV22MINSF-SF": {
-      "observations": 21,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 20,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-23T02:51:31.700Z",
-      "firstYesAsk": 0.6,
+      "firstYesAsk": 0.58,
       "latestYesAsk": 0.96,
       "latestNoAsk": 0.05,
-      "yesAskChangeCents": 36,
+      "yesAskChangeCents": 38,
       "yesAskLow": 0.58,
       "yesAskHigh": 0.96,
       "recent": [
@@ -1057,8 +905,8 @@
       ]
     },
     "KXNFLGAME-26NOV22NOCHI-CHI": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
       "firstYesAsk": 0.83,
       "latestYesAsk": 0.98,
@@ -1118,15 +966,15 @@
       ]
     },
     "KXNFLGAME-26NOV22NOCHI-NO": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
-      "firstYesAsk": 0.2,
+      "firstYesAsk": 0.18,
       "latestYesAsk": 0.03,
       "latestNoAsk": 0.98,
-      "yesAskChangeCents": -17,
+      "yesAskChangeCents": -15,
       "yesAskLow": 0.03,
-      "yesAskHigh": 0.2,
+      "yesAskHigh": 0.18,
       "recent": [
         {
           "at": "2026-11-19T00:27:13.696Z",
@@ -1179,13 +1027,13 @@
       ]
     },
     "KXNFLGAME-26NOV22NYJLAC-LAC": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
-      "firstYesAsk": 0.62,
+      "firstYesAsk": 0.63,
       "latestYesAsk": 0.61,
       "latestNoAsk": 0.4,
-      "yesAskChangeCents": -1,
+      "yesAskChangeCents": -2,
       "yesAskLow": 0.6,
       "yesAskHigh": 0.63,
       "recent": [
@@ -1240,13 +1088,13 @@
       ]
     },
     "KXNFLGAME-26NOV22NYJLAC-NYJ": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
-      "firstYesAsk": 0.4,
+      "firstYesAsk": 0.39,
       "latestYesAsk": 0.4,
       "latestNoAsk": 0.61,
-      "yesAskChangeCents": 0,
+      "yesAskChangeCents": 1,
       "yesAskLow": 0.38,
       "yesAskHigh": 0.41,
       "recent": [
@@ -1301,8 +1149,8 @@
       ]
     },
     "KXNFLGAME-26NOV22PITPHI-PHI": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
       "firstYesAsk": 0.34,
       "latestYesAsk": 0.92,
@@ -1362,13 +1210,13 @@
       ]
     },
     "KXNFLGAME-26NOV22PITPHI-PIT": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
-      "firstYesAsk": 0.68,
+      "firstYesAsk": 0.67,
       "latestYesAsk": 0.09,
       "latestNoAsk": 0.92,
-      "yesAskChangeCents": -59,
+      "yesAskChangeCents": -58,
       "yesAskLow": 0.09,
       "yesAskHigh": 0.68,
       "recent": [
@@ -1423,8 +1271,8 @@
       ]
     },
     "KXNFLGAME-26NOV22TBDET-DET": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
       "firstYesAsk": 0.7,
       "latestYesAsk": 0.96,
@@ -1484,13 +1332,13 @@
       ]
     },
     "KXNFLGAME-26NOV22TBDET-TB": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
-      "firstYesAsk": 0.31,
+      "firstYesAsk": 0.3,
       "latestYesAsk": 0.05,
       "latestNoAsk": 0.96,
-      "yesAskChangeCents": -26,
+      "yesAskChangeCents": -25,
       "yesAskLow": 0.05,
       "yesAskHigh": 0.33,
       "recent": [
@@ -1545,13 +1393,13 @@
       ]
     },
     "KXNFLGAME-26NOV22TENDAL-DAL": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
-      "firstYesAsk": 0.8,
+      "firstYesAsk": 0.79,
       "latestYesAsk": 1,
       "latestNoAsk": 0.01,
-      "yesAskChangeCents": 20,
+      "yesAskChangeCents": 21,
       "yesAskLow": 0.77,
       "yesAskHigh": 1,
       "recent": [
@@ -1606,8 +1454,8 @@
       ]
     },
     "KXNFLGAME-26NOV22TENDAL-TEN": {
-      "observations": 20,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 19,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-22T20:45:04.589Z",
       "firstYesAsk": 0.21,
       "latestYesAsk": 0.01,
@@ -1667,14 +1515,14 @@
       ]
     },
     "KXNFLGAME-26NOV23CINWAS-CIN": {
-      "observations": 23,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 22,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-24T02:55:29.432Z",
-      "firstYesAsk": 0.66,
+      "firstYesAsk": 0.71,
       "latestYesAsk": 0.73,
       "latestNoAsk": 0.28,
-      "yesAskChangeCents": 7,
-      "yesAskLow": 0.66,
+      "yesAskChangeCents": 2,
+      "yesAskLow": 0.71,
       "yesAskHigh": 0.73,
       "recent": [
         {
@@ -1728,15 +1576,15 @@
       ]
     },
     "KXNFLGAME-26NOV23CINWAS-WAS": {
-      "observations": 23,
-      "firstSeen": "2026-11-15T22:53:44.815Z",
+      "observations": 22,
+      "firstSeen": "2026-11-16T06:39:12.689Z",
       "lastSeen": "2026-11-24T02:55:29.432Z",
-      "firstYesAsk": 0.37,
+      "firstYesAsk": 0.32,
       "latestYesAsk": 0.28,
       "latestNoAsk": 0.73,
-      "yesAskChangeCents": -9,
+      "yesAskChangeCents": -4,
       "yesAskLow": 0.28,
-      "yesAskHigh": 0.37,
+      "yesAskHigh": 0.32,
       "recent": [
         {
           "at": "2026-11-20T03:25:04.388Z",
@@ -2643,20 +2491,16 @@
       ]
     },
     "KXNFLGAME-26NOV29LVCLE-CLE": {
-      "observations": 34,
+      "observations": 35,
       "firstSeen": "2026-11-17T13:31:50.108Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.7,
-      "latestYesAsk": 0.7,
-      "latestNoAsk": 0.31,
-      "yesAskChangeCents": 0,
+      "latestYesAsk": 0.73,
+      "latestNoAsk": 0.28,
+      "yesAskChangeCents": 3,
       "yesAskLow": 0.64,
-      "yesAskHigh": 0.7,
+      "yesAskHigh": 0.73,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.69
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.69
@@ -2700,24 +2544,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.7
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.73
         }
       ]
     },
     "KXNFLGAME-26NOV29LVCLE-LV": {
-      "observations": 34,
+      "observations": 35,
       "firstSeen": "2026-11-17T13:31:50.108Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.44,
-      "latestYesAsk": 0.31,
-      "latestNoAsk": 0.7,
-      "yesAskChangeCents": -13,
-      "yesAskLow": 0.31,
+      "latestYesAsk": 0.29,
+      "latestNoAsk": 0.72,
+      "yesAskChangeCents": -15,
+      "yesAskLow": 0.29,
       "yesAskHigh": 0.44,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.33
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.33
@@ -2761,6 +2605,10 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.31
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.29
         }
       ]
     },
@@ -3619,20 +3467,16 @@
       ]
     },
     "KXNFLGAME-26NOV30CARTB-CAR": {
-      "observations": 34,
+      "observations": 35,
       "firstSeen": "2026-11-17T13:31:50.108Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.56,
-      "latestYesAsk": 0.4,
-      "latestNoAsk": 0.61,
-      "yesAskChangeCents": -16,
-      "yesAskLow": 0.4,
+      "latestYesAsk": 0.37,
+      "latestNoAsk": 0.64,
+      "yesAskChangeCents": -19,
+      "yesAskLow": 0.37,
       "yesAskHigh": 0.56,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.42
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.41
@@ -3676,24 +3520,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.4
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.37
         }
       ]
     },
     "KXNFLGAME-26NOV30CARTB-TB": {
-      "observations": 34,
+      "observations": 35,
       "firstSeen": "2026-11-17T13:31:50.108Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.69,
-      "latestYesAsk": 0.61,
-      "latestNoAsk": 0.4,
-      "yesAskChangeCents": -8,
+      "latestYesAsk": 0.64,
+      "latestNoAsk": 0.37,
+      "yesAskChangeCents": -5,
       "yesAskLow": 0.54,
       "yesAskHigh": 0.69,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.6
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.6
@@ -3737,24 +3581,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.61
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.64
         }
       ]
     },
     "KXNFLGAME-26DEC03KCLAR-KC": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.61,
-      "latestYesAsk": 0.55,
+      "latestYesAsk": 0.54,
       "latestNoAsk": 0.47,
-      "yesAskChangeCents": -6,
+      "yesAskChangeCents": -7,
       "yesAskLow": 0.51,
       "yesAskHigh": 0.61,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.53
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.53
@@ -3798,24 +3642,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.55
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.54
         }
       ]
     },
     "KXNFLGAME-26DEC03KCLAR-LAR": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.51,
-      "latestYesAsk": 0.46,
+      "latestYesAsk": 0.47,
       "latestNoAsk": 0.55,
-      "yesAskChangeCents": -5,
+      "yesAskChangeCents": -4,
       "yesAskLow": 0.46,
       "yesAskHigh": 0.51,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.5
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.5
@@ -3859,25 +3703,25 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.46
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.47
         }
       ]
     },
     "KXNFLGAME-26DEC06BUFNE-BUF": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.76,
-      "latestYesAsk": 0.88,
-      "latestNoAsk": 0.13,
-      "yesAskChangeCents": 12,
+      "latestYesAsk": 0.84,
+      "latestNoAsk": 0.17,
+      "yesAskChangeCents": 8,
       "yesAskLow": 0.76,
       "yesAskHigh": 0.88,
       "recent": [
         {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.88
-        },
-        {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.88
         },
@@ -3920,25 +3764,25 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.88
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.84
         }
       ]
     },
     "KXNFLGAME-26DEC06BUFNE-NE": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.4,
-      "latestYesAsk": 0.14,
-      "latestNoAsk": 0.87,
-      "yesAskChangeCents": -26,
+      "latestYesAsk": 0.17,
+      "latestNoAsk": 0.84,
+      "yesAskChangeCents": -23,
       "yesAskLow": 0.13,
       "yesAskHigh": 0.4,
       "recent": [
         {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.13
-        },
-        {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.14
         },
@@ -3981,24 +3825,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.14
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.17
         }
       ]
     },
     "KXNFLGAME-26DEC06CARMIN-CAR": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.4,
-      "latestYesAsk": 0.31,
-      "latestNoAsk": 0.72,
-      "yesAskChangeCents": -9,
-      "yesAskLow": 0.31,
+      "latestYesAsk": 0.3,
+      "latestNoAsk": 0.71,
+      "yesAskChangeCents": -10,
+      "yesAskLow": 0.3,
       "yesAskHigh": 0.4,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.33
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.33
@@ -4042,24 +3886,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.31
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.3
         }
       ]
     },
     "KXNFLGAME-26DEC06CARMIN-MIN": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.75,
-      "latestYesAsk": 0.72,
-      "latestNoAsk": 0.31,
-      "yesAskChangeCents": -3,
+      "latestYesAsk": 0.71,
+      "latestNoAsk": 0.3,
+      "yesAskChangeCents": -4,
       "yesAskLow": 0.69,
       "yesAskHigh": 0.75,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.7
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.7
@@ -4103,24 +3947,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.72
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.71
         }
       ]
     },
     "KXNFLGAME-26DEC06CINCLE-CIN": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.68,
-      "latestYesAsk": 0.69,
-      "latestNoAsk": 0.32,
-      "yesAskChangeCents": 1,
+      "latestYesAsk": 0.7,
+      "latestNoAsk": 0.31,
+      "yesAskChangeCents": 2,
       "yesAskLow": 0.68,
       "yesAskHigh": 0.71,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.69
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.69
@@ -4164,24 +4008,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.69
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.7
         }
       ]
     },
     "KXNFLGAME-26DEC06CINCLE-CLE": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.74,
       "latestYesAsk": 0.32,
-      "latestNoAsk": 0.7,
+      "latestNoAsk": 0.69,
       "yesAskChangeCents": -42,
       "yesAskLow": 0.32,
       "yesAskHigh": 0.74,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.32
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.32
@@ -4225,24 +4069,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.32
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.32
         }
       ]
     },
     "KXNFLGAME-26DEC06DETATL-ATL": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.45,
-      "latestYesAsk": 0.34,
-      "latestNoAsk": 0.68,
-      "yesAskChangeCents": -11,
-      "yesAskLow": 0.33,
+      "latestYesAsk": 0.32,
+      "latestNoAsk": 0.69,
+      "yesAskChangeCents": -13,
+      "yesAskLow": 0.32,
       "yesAskHigh": 0.45,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.37
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.37
@@ -4286,24 +4130,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.34
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.32
         }
       ]
     },
     "KXNFLGAME-26DEC06DETATL-DET": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.6,
-      "latestYesAsk": 0.68,
-      "latestNoAsk": 0.33,
-      "yesAskChangeCents": 8,
+      "latestYesAsk": 0.69,
+      "latestNoAsk": 0.32,
+      "yesAskChangeCents": 9,
       "yesAskLow": 0.6,
       "yesAskHigh": 0.71,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.66
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.66
@@ -4347,24 +4191,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.68
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.69
         }
       ]
     },
     "KXNFLGAME-26DEC06GBNO-GB": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.65,
-      "latestYesAsk": 0.7,
-      "latestNoAsk": 0.32,
-      "yesAskChangeCents": 5,
+      "latestYesAsk": 0.73,
+      "latestNoAsk": 0.29,
+      "yesAskChangeCents": 8,
       "yesAskLow": 0.65,
       "yesAskHigh": 0.73,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.71
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.73
@@ -4408,24 +4252,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.7
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.73
         }
       ]
     },
     "KXNFLGAME-26DEC06GBNO-NO": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.47,
-      "latestYesAsk": 0.33,
-      "latestNoAsk": 0.69,
-      "yesAskChangeCents": -14,
-      "yesAskLow": 0.31,
+      "latestYesAsk": 0.28,
+      "latestNoAsk": 0.73,
+      "yesAskChangeCents": -19,
+      "yesAskLow": 0.28,
       "yesAskHigh": 0.47,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.31
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.32
@@ -4469,24 +4313,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.33
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.28
         }
       ]
     },
     "KXNFLGAME-26DEC06HOUPIT-HOU": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.72,
       "latestYesAsk": 0.6,
-      "latestNoAsk": 0.42,
+      "latestNoAsk": 0.41,
       "yesAskChangeCents": -12,
       "yesAskLow": 0.6,
       "yesAskHigh": 0.72,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.66
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.68
@@ -4530,24 +4374,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.6
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.6
         }
       ]
     },
     "KXNFLGAME-26DEC06HOUPIT-PIT": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.45,
       "latestYesAsk": 0.41,
-      "latestNoAsk": 0.61,
+      "latestNoAsk": 0.6,
       "yesAskChangeCents": -4,
       "yesAskLow": 0.34,
       "yesAskHigh": 0.45,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.36
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.35
@@ -4591,24 +4435,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.41
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.41
         }
       ]
     },
     "KXNFLGAME-26DEC06JACCHI-CHI": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.51,
-      "latestYesAsk": 0.63,
-      "latestNoAsk": 0.38,
-      "yesAskChangeCents": 12,
+      "latestYesAsk": 0.64,
+      "latestNoAsk": 0.37,
+      "yesAskChangeCents": 13,
       "yesAskLow": 0.47,
-      "yesAskHigh": 0.63,
+      "yesAskHigh": 0.64,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.58
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.59
@@ -4652,24 +4496,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.63
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.64
         }
       ]
     },
     "KXNFLGAME-26DEC06JACCHI-JAC": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.46,
-      "latestYesAsk": 0.39,
-      "latestNoAsk": 0.63,
-      "yesAskChangeCents": -7,
-      "yesAskLow": 0.39,
+      "latestYesAsk": 0.37,
+      "latestNoAsk": 0.64,
+      "yesAskChangeCents": -9,
+      "yesAskLow": 0.37,
       "yesAskHigh": 0.57,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.44
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.44
@@ -4713,24 +4557,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.39
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.37
         }
       ]
     },
     "KXNFLGAME-26DEC06LACTB-LAC": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.41,
-      "latestYesAsk": 0.29,
-      "latestNoAsk": 0.73,
-      "yesAskChangeCents": -12,
-      "yesAskLow": 0.29,
+      "latestYesAsk": 0.27,
+      "latestNoAsk": 0.74,
+      "yesAskChangeCents": -14,
+      "yesAskLow": 0.27,
       "yesAskHigh": 0.41,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.31
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.31
@@ -4774,24 +4618,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.29
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.27
         }
       ]
     },
     "KXNFLGAME-26DEC06LACTB-TB": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.76,
-      "latestYesAsk": 0.7,
-      "latestNoAsk": 0.31,
-      "yesAskChangeCents": -6,
+      "latestYesAsk": 0.75,
+      "latestNoAsk": 0.26,
+      "yesAskChangeCents": -1,
       "yesAskLow": 0.7,
       "yesAskHigh": 0.76,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.72
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.72
@@ -4835,24 +4679,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.7
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.75
         }
       ]
     },
     "KXNFLGAME-26DEC06MIADEN-DEN": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.81,
-      "latestYesAsk": 0.84,
-      "latestNoAsk": 0.17,
-      "yesAskChangeCents": 3,
+      "latestYesAsk": 0.91,
+      "latestNoAsk": 0.1,
+      "yesAskChangeCents": 10,
       "yesAskLow": 0.81,
       "yesAskHigh": 0.92,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.91
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.91
@@ -4896,24 +4740,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.84
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.91
         }
       ]
     },
     "KXNFLGAME-26DEC06MIADEN-MIA": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.39,
-      "latestYesAsk": 0.16,
-      "latestNoAsk": 0.85,
-      "yesAskChangeCents": -23,
+      "latestYesAsk": 0.1,
+      "latestNoAsk": 0.91,
+      "yesAskChangeCents": -29,
       "yesAskLow": 0.1,
       "yesAskHigh": 0.39,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.1
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.1
@@ -4957,24 +4801,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.16
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.1
         }
       ]
     },
     "KXNFLGAME-26DEC06PHIARI-ARI": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.57,
-      "latestYesAsk": 0.38,
-      "latestNoAsk": 0.63,
-      "yesAskChangeCents": -19,
-      "yesAskLow": 0.38,
+      "latestYesAsk": 0.37,
+      "latestNoAsk": 0.64,
+      "yesAskChangeCents": -20,
+      "yesAskLow": 0.37,
       "yesAskHigh": 0.57,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.42
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.42
@@ -5018,24 +4862,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.38
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.37
         }
       ]
     },
     "KXNFLGAME-26DEC06PHIARI-PHI": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.7,
-      "latestYesAsk": 0.63,
-      "latestNoAsk": 0.39,
-      "yesAskChangeCents": -7,
+      "latestYesAsk": 0.64,
+      "latestNoAsk": 0.37,
+      "yesAskChangeCents": -6,
       "yesAskLow": 0.6,
       "yesAskHigh": 0.7,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.61
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.61
@@ -5079,24 +4923,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.63
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.64
         }
       ]
     },
     "KXNFLGAME-26DEC06SFNYG-NYG": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.36,
-      "latestYesAsk": 0.33,
-      "latestNoAsk": 0.69,
-      "yesAskChangeCents": -3,
+      "latestYesAsk": 0.29,
+      "latestNoAsk": 0.72,
+      "yesAskChangeCents": -7,
       "yesAskLow": 0.27,
       "yesAskHigh": 0.36,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.27
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.27
@@ -5140,24 +4984,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.33
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.29
         }
       ]
     },
     "KXNFLGAME-26DEC06SFNYG-SF": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.76,
-      "latestYesAsk": 0.68,
-      "latestNoAsk": 0.34,
-      "yesAskChangeCents": -8,
+      "latestYesAsk": 0.73,
+      "latestNoAsk": 0.28,
+      "yesAskChangeCents": -3,
       "yesAskLow": 0.68,
       "yesAskHigh": 0.76,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.75
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.75
@@ -5201,24 +5045,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.68
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.73
         }
       ]
     },
     "KXNFLGAME-26DEC06WASTEN-TEN": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.26,
-      "latestYesAsk": 0.33,
-      "latestNoAsk": 0.68,
-      "yesAskChangeCents": 7,
+      "latestYesAsk": 0.3,
+      "latestNoAsk": 0.71,
+      "yesAskChangeCents": 4,
       "yesAskLow": 0.26,
       "yesAskHigh": 0.37,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.34
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.34
@@ -5262,24 +5106,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.33
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.3
         }
       ]
     },
     "KXNFLGAME-26DEC06WASTEN-WAS": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.78,
-      "latestYesAsk": 0.69,
-      "latestNoAsk": 0.33,
-      "yesAskChangeCents": -9,
+      "latestYesAsk": 0.71,
+      "latestNoAsk": 0.3,
+      "yesAskChangeCents": -7,
       "yesAskLow": 0.67,
       "yesAskHigh": 0.78,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.69
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.68
@@ -5323,24 +5167,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.69
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.71
         }
       ]
     },
     "KXNFLGAME-26DEC07DALSEA-DAL": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.52,
-      "latestYesAsk": 0.32,
-      "latestNoAsk": 0.7,
-      "yesAskChangeCents": -20,
+      "latestYesAsk": 0.28,
+      "latestNoAsk": 0.74,
+      "yesAskChangeCents": -24,
       "yesAskLow": 0.28,
       "yesAskHigh": 0.52,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.31
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.31
@@ -5384,24 +5228,24 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.32
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.28
         }
       ]
     },
     "KXNFLGAME-26DEC07DALSEA-SEA": {
-      "observations": 15,
+      "observations": 16,
       "firstSeen": "2026-11-24T14:55:48.822Z",
-      "lastSeen": "2026-11-29T21:47:46.340Z",
+      "lastSeen": "2026-11-30T03:29:08.366Z",
       "firstYesAsk": 0.64,
-      "latestYesAsk": 0.71,
-      "latestNoAsk": 0.32,
-      "yesAskChangeCents": 7,
+      "latestYesAsk": 0.74,
+      "latestNoAsk": 0.27,
+      "yesAskChangeCents": 10,
       "yesAskLow": 0.64,
       "yesAskHigh": 0.74,
       "recent": [
-        {
-          "at": "2026-11-25T21:46:10.669Z",
-          "yesAsk": 0.72
-        },
         {
           "at": "2026-11-26T04:10:45.141Z",
           "yesAsk": 0.71
@@ -5445,21 +5289,25 @@
         {
           "at": "2026-11-29T21:47:46.340Z",
           "yesAsk": 0.71
+        },
+        {
+          "at": "2026-11-30T03:29:08.366Z",
+          "yesAsk": 0.74
         }
       ]
     }
   },
   "settlements": {
     "available": true,
-    "fetchedAt": "2026-11-29T21:47:46.340Z",
-    "trackedContracts": 96,
+    "fetchedAt": "2026-11-30T03:29:08.366Z",
+    "trackedContracts": 88,
     "verifiedSettlements": 0,
-    "unresolvedOrUnverified": 96,
+    "unresolvedOrUnverified": 88,
     "records": [],
     "note": "Verified public market outcomes linked to archived quotes. First ask is not a fill; no strategy ROI is implied."
   },
   "pairedEvidence": {
-    "generatedAt": "2026-11-29T21:47:46.340Z",
+    "generatedAt": "2026-11-30T03:29:08.366Z",
     "windowDays": 35,
     "attempts": 2,
     "successfulCaptures": 2,
